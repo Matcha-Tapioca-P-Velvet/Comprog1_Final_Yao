@@ -1,0 +1,11 @@
+<!-- templates/methodology.html -->
+{% extends "base.html" %}
+{% block title %}Methodology — AIM-02{% endblock %}
+{% block content %}
+<div class="card p-4 bg-white">
+  <h1 class="h3 mb-3">Methodology & Project Alignment</h1>
+  <p><strong>Topic ID:</strong> AIM-02 (Acoustic Anomaly Detection, Student No. 1186, Surname Initial J).</p>
+  <p><strong>Dataset:</strong> DCASE 2020 Task 2 (<a href="{{ dataset_url }}" target="_blank" rel="noopener">{{ dataset_url }}</a>).</p>
+  <p><strong>Pipeline & App Architecture:</strong> Retains Flask, SQLAlchemy, Flask-Login, and Flask-WTF authentication with an 8-stage Python analytics pipeline under <code>analysis/</code>, flagging 1.5×IQR outliers transparently and serving graphs and animations through protected routes.</p>
+</div>
+{% endblock %}
